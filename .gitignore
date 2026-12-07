@@ -1,0 +1,10 @@
+# 本地截图输出（调试用，不入库）
+frames/
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统
+.DS_Store
+Thumbs.db
